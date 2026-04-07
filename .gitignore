@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# OS junk
+._*

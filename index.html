@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интек — Умный дом под ключ</title>
+    <meta name="description"
+        content="Проектирование и установка систем умный дом. Освещение, микроклимат, безопасность, мультимедиа. Премиальные решения для вашего дома.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-line"></div>
+            <span class="preloader-text">Интек</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Интек" class="site-logo">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#services" class="nav-link">Услуги</a>
+
+                <a href="#smart-demo" class="nav-link">Управление</a>
+                <a href="#about" class="nav-link">О нас</a>
+                <a href="#projects" class="nav-link">Проекты</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="hero.png" alt="Умный дом интерьер">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-label">Проектирование, монтаж и настройка</div>
+            <h1 class="hero-title">
+                <span class="hero-accent-line"></span>
+                УМНЫЙ<br>ДОМ
+            </h1>
+            <p class="hero-subtitle">Создаём интеллектуальные пространства,<br>в которых технологии служат комфорту</p>
+            <button type="button" class="hero-btn" id="openConstructor">
+                <span>Рассчитать стоимость</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+        <div class="hero-scroll">
+            <div class="hero-scroll-line"></div>
+            <span>Вниз</span>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Что делает<br>дом умным?</h2>
+                <p class="section-desc">Задача умного дома — создавать повседневный комфорт, экономить ваше время и
+                    энергию</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="20" r="8" stroke="#E8740C" stroke-width="2" />
+                            <path d="M18 32h12M20 36h8" stroke="#E8740C" stroke-width="2" stroke-linecap="round" />
+                            <path d="M24 4v4M4 20h4M40 20h4M9.86 6.86l2.83 2.83M35.31 6.86l-2.83 2.83" stroke="#E8740C"
+                                stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Освещение</h3>
+                    <p class="service-text">Настройте особый свет на все случаи жизни. Световые сценарии, диммирование и
+                        автоматика по расписанию.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="#E8740C" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="24" cy="24" r="10" stroke="#E8740C" stroke-width="2" />
+                            <path d="M24 18v6l4 4" stroke="#E8740C" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Микроклимат</h3>
+                    <p class="service-text">Вентиляция, отопление, кондиционеры, увлажнение — управление всем с одной
+                        панели или в приложении.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="12" width="32" height="24" rx="3" stroke="#E8740C" stroke-width="2" />
+                            <circle cx="24" cy="24" r="6" stroke="#E8740C" stroke-width="2" />
+                            <circle cx="24" cy="24" r="2" fill="#E8740C" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Безопасность</h3>
+                    <p class="service-text">Видеонаблюдение, домофония, охранная и пожарная сигнализация. Контроль дома
+                        из любой точки мира.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="10" y="8" width="28" height="20" rx="3" stroke="#E8740C" stroke-width="2" />
+                            <path d="M18 32h12M24 28v4" stroke="#E8740C" stroke-width="2" stroke-linecap="round" />
+                            <path d="M16 16h4M16 20h8" stroke="#E8740C" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Мультимедиа</h3>
+                    <p class="service-text">Домашний кинотеатр, мультирум. Управляйте музыкой в любой комнате с любых
+                        устройств.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 12h32v28H8z" stroke="#E8740C" stroke-width="2" stroke-linejoin="round" />
+                            <path d="M8 12l8-4h32l-8 4" stroke="#E8740C" stroke-width="2" stroke-linejoin="round" />
+                            <path d="M40 12l8-4v28l-8 4" stroke="#E8740C" stroke-width="2" stroke-linejoin="round" />
+                            <path d="M14 20v12" stroke="#E8740C" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Шторы и жалюзи</h3>
+                    <p class="service-text">Дистанционное управление шторами с электроприводом. Идеальное решение для
+                        высоких потолков.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L6 14v20l18 10 18-10V14L24 4z" stroke="#E8740C" stroke-width="2"
+                                stroke-linejoin="round" />
+                            <path d="M24 24v20M24 24L6 14M24 24l18-10" stroke="#E8740C" stroke-width="2"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Электромонтаж</h3>
+                    <p class="service-text">Электромонтажные работы, сборка и установка электрощитов. Разработка
+                        электрического проекта.</p>
+                    <a href="#" class="service-link">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart Home Demo — Interactive Visualization -->
+    <section class="smart-demo" id="smart-demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Экосистема<br>у вас на ладони</h2>
+                <p class="section-desc">Управляйте всеми системами дома из одного приложения — где бы вы ни находились
+                </p>
+            </div>
+        </div>
+        <div class="demo-stage">
+            <div class="demo-stage-glow"></div>
+            <!-- Phone mockup -->
+            <div class="phone-mockup">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen" id="phoneScreen">
+                        <!-- App Top Bar -->
+                        <div class="app-bar">
+                            <span class="app-greeting">Добро пожаловать</span>
+                            <span class="app-home-name">Мой дом</span>
+                        </div>
+                        <!-- Quick Stats Row -->
+                        <div class="app-stats-row">
+                            <div class="app-stat">
+                                <span class="app-stat-value">22°</span>
+                                <span class="app-stat-label">Температура</span>
+                            </div>
+                            <div class="app-stat-divider"></div>
+                            <div class="app-stat">
+                                <span class="app-stat-value">48%</span>
+                                <span class="app-stat-label">Влажность</span>
+                            </div>
+                            <div class="app-stat-divider"></div>
+                            <div class="app-stat">
+                                <span class="app-stat-value">0</span>
+                                <span class="app-stat-label">Активных</span>
+                            </div>
+                        </div>
+                        <!-- Room Controls Grid -->
+                        <div class="app-rooms">
+                            <div class="app-room-card">
+                                <div class="app-room-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <circle cx="12" cy="11" r="4" stroke="currentColor" stroke-width="1.5" />
+                                        <path d="M9 17h6M10 20h4" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" />
+                                        <path d="M12 2v2M4 11H2M22 11h-2M5.64 4.64l1.41 1.41M16.95 6.05l1.41-1.41"
+                                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <span class="app-room-name">Освещение</span>
+                                <span class="app-room-status">Выкл</span>
+                                <div class="app-room-toggle" data-control="lighting"></div>
+                            </div>
+                            <div class="app-room-card" id="climateCard">
+                                <div class="app-room-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path
+                                            d="M12 3v2M5.63 5.63l1.42 1.42M3 12h2M5.63 18.37l1.42-1.42M12 19v2M18.37 18.37l-1.42-1.42M21 12h-2M18.37 5.63l-1.42 1.42"
+                                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                        <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5" />
+                                    </svg>
+                                </div>
+                                <span class="app-room-name">Климат</span>
+                                <span class="app-room-status">Выкл</span>
+                                <div class="app-room-toggle" data-control="climate"></div>
+                            </div>
+                            <div class="app-room-card">
+                                <div class="app-room-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor"
+                                            stroke-width="1.5" />
+                                        <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" />
+                                        <circle cx="12" cy="12" r="1" fill="currentColor" />
+                                    </svg>
+                                </div>
+                                <span class="app-room-name">Камеры</span>
+                                <span class="app-room-status">Выкл</span>
+                                <div class="app-room-toggle"></div>
+                            </div>
+                            <div class="app-room-card">
+                                <div class="app-room-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor"
+                                            stroke-width="1.5" />
+                                        <path d="M9 18h6" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <span class="app-room-name">Шторы</span>
+                                <span class="app-room-status">Закрыты</span>
+                                <div class="app-room-toggle"></div>
+                            </div>
+                        </div>
+                        <!-- Climate Sliders Panel -->
+                        <div class="climate-panel" id="climatePanel">
+                            <div class="climate-slider-group">
+                                <div class="climate-slider-header">
+                                    <span class="climate-slider-label">Температура</span>
+                                    <span class="climate-slider-value" id="tempValue">22°C</span>
+                                </div>
+                                <input type="range" class="climate-range" id="tempRange" min="16" max="30" value="22">
+                            </div>
+                            <div class="climate-slider-group">
+                                <div class="climate-slider-header">
+                                    <span class="climate-slider-label">Влажность</span>
+                                    <span class="climate-slider-value" id="humValue">48%</span>
+                                </div>
+                                <input type="range" class="climate-range" id="humRange" min="30" max="70" value="48">
+                            </div>
+                        </div>
+                        <!-- Bottom nav -->
+                        <div class="app-bottom-nav">
+                            <div class="app-nav-item active" data-tab="home" title="Главная">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h12a1 1 0 001-1V10" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div class="app-nav-item" data-tab="history" title="История">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div class="app-nav-item" data-tab="settings" title="Настройки">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" />
+                                    <path
+                                        d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Floating ecosystem icons — orbital ring -->
+            <div class="eco-float eco-float--alice" title="Яндекс Алиса">
+                <div class="eco-float-inner">
+                    <svg viewBox="0 0 40 40">
+                        <circle cx="20" cy="20" r="18" fill="#7B2FBE" />
+                        <path d="M20 10c-2 0-4 8-4 14h3v6h2v-6h3c0-6-2-14-4-14z" fill="#fff" />
+                    </svg>
+                    <span>Алиса</span>
+                </div>
+            </div>
+            <div class="eco-float eco-float--homekit" title="Apple HomeKit">
+                <div class="eco-float-inner">
+                    <svg viewBox="0 0 40 40">
+                        <rect rx="8" width="40" height="40" fill="#FF9500" />
+                        <path d="M20 10l-10 8v10h7v-6h6v6h7V18L20 10z" fill="#fff" />
+                    </svg>
+                    <span>HomeKit</span>
+                </div>
+            </div>
+            <div class="eco-float eco-float--knx" title="KNX">
+                <div class="eco-float-inner">
+                    <svg viewBox="0 0 40 40">
+                        <rect rx="8" width="40" height="40" fill="#00A650" /><text x="50%" y="55%" text-anchor="middle"
+                            dominant-baseline="middle" fill="#fff" font-weight="700" font-size="13"
+                            font-family="Montserrat,sans-serif">KNX</text>
+                    </svg>
+                    <span>KNX</span>
+                </div>
+            </div>
+            <div class="eco-float eco-float--google" title="Google Home">
+                <div class="eco-float-inner">
+                    <svg viewBox="0 0 40 40">
+                        <rect rx="8" width="40" height="40" fill="#fff" />
+                        <path d="M11 20l9-8 9 8" stroke="#4285F4" stroke-width="2.5" fill="none" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M14 18v10h4v-6h4v6h4V18" stroke="#34A853" stroke-width="2" fill="none"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>Google</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">Умный дом<br>с человеческим<br>лицом</h2>
+                </div>
+                <div class="about-right">
+                    <p class="about-text">Мы предлагаем комплексное решение для управления всеми системами вашего дома.
+                        От проектирования до монтажа и настройки — ваш комфорт в надёжных руках.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="150">0</span>
+                            <span class="stat-label">Реализованных проектов</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">8 лет</span>
+                            <span class="stat-label">Опыт работы</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Техническая поддержка</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Control -->
+    <section class="control" id="control">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Способы<br>управления</h2>
+                <p class="section-desc">Не только красиво, но и высокотехнологично</p>
+            </div>
+            <div class="control-grid">
+                <div class="control-card">
+                    <div class="control-num">01</div>
+                    <h3>Выключатели</h3>
+                    <p>Клавишные и сенсорные выключатели, терморегуляторы с экраном — любое ваше желание вплоть до
+                        отделки из любых материалов.</p>
+                </div>
+                <div class="control-card">
+                    <div class="control-num">02</div>
+                    <h3>Сенсорные панели</h3>
+                    <p>Центральный пункт управления, вмещающий до 96 функций на одном экране.</p>
+                </div>
+                <div class="control-card">
+                    <div class="control-num">03</div>
+                    <h3>Смартфон и планшет</h3>
+                    <p>Полное управление домом из мобильного приложения. Контроль из любой точки мира.</p>
+                </div>
+                <div class="control-card">
+                    <div class="control-num">04</div>
+                    <h3>Голосовые помощники</h3>
+                    <p>Интеграция с Алисой, Siri и Google Assistant. Просто скажите, что вам нужно.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Наши проекты</h2>
+            </div>
+            <div class="projects-showcase">
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="projects/room_living.jpeg" alt="Проект 1">
+                        <div class="project-overlay">
+                            <span class="project-tag">Квартира 180 м²</span>
+                        </div>
+                    </div>
+                    <h3>Пентхаус на Невском</h3>
+                    <p>Полная автоматизация: освещение, климат, шторы, мультимедиа</p>
+                </div>
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="projects/room_hallway1.jpg" alt="Проект 2">
+                        <div class="project-overlay">
+                            <span class="project-tag">Коттедж 350 м²</span>
+                        </div>
+                    </div>
+                    <h3>Загородный дом в Репино</h3>
+                    <p>Умный дом KNX: 12 зон освещения, климат-контроль, видеонаблюдение</p>
+                </div>
+                <div class="project-item">
+                    <div class="project-image">
+                        <img src="projects/room_hallway2.jpg" alt="Проект 3">
+                        <div class="project-overlay">
+                            <span class="project-tag">Апартаменты 120 м²</span>
+                        </div>
+                    </div>
+                    <h3>Апартаменты на Крестовском</h3>
+                    <p>Интеграция умного освещения, теплые полы, система защиты от протечек и мультирум</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-number">05</span>
+                    <h2 class="section-title">Поможем найти<br>решение для<br>вашего проекта</h2>
+                    <div class="contact-details">
+                        <a href="tel:+79052882288" class="contact-item">
+                            <span class="contact-label">Телефон</span>
+                            <span class="contact-value">+7 905 288-22-88</span>
+                        </a>
+                        <a href="mailto:inteq.spb@mail.ru" class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">inteq.spb@mail.ru</span>
+                        </a>
+                        <div class="contact-item">
+                            <span class="contact-label">Шоурум</span>
+                            <span class="contact-value">ул. Дегтярёва, 4-а<br>Санкт-Петербург, Россия</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Ваше имя</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" required placeholder=" ">
+                            <label for="phone">Телефон</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="3" placeholder=" "></textarea>
+                            <label for="message">Расскажите о проекте</label>
+                        </div>
+                        <button type="submit" class="form-btn">
+                            <span>Отправить заявку</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a href="#" class="footer-logo">
+                    <img src="logo.png" alt="Интек" class="site-logo site-logo--footer">
+                </a>
+                <div class="footer-links">
+                    <a href="#services">Услуги</a>
+                    <a href="#about">О нас</a>
+                    <a href="#smart-demo">Управление</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Telegram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="WhatsApp">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Интек. Все права защищены.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Constructor Modal -->
+    <div class="constructor-overlay" id="constructorOverlay">
+        <div class="constructor-modal" id="constructorModal">
+            <button class="constructor-close" id="constructorClose" aria-label="Закрыть">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+            </button>
+
+            <div class="constructor-body">
+                <!-- Left: configurator -->
+                <div class="constructor-config">
+                    <div class="constructor-header">
+                        <h2 class="constructor-title">Конфигуратор<br>умного дома</h2>
+                        <p class="constructor-subtitle">Выберите нужные системы и получите предварительную оценку</p>
+                    </div>
+
+                    <!-- Area input -->
+                    <div class="constructor-area">
+                        <label class="constructor-area-label">Площадь помещения</label>
+                        <div class="constructor-area-row">
+                            <input type="range" id="areaRange" min="30" max="500" value="100" class="constructor-range">
+                            <div class="constructor-area-value">
+                                <input type="number" id="areaInput" min="30" max="500" value="100"
+                                    class="constructor-area-num">
+                                <span>м²</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="constructor-services">
+
+                        <!-- 1. Освещение -->
+                        <div class="cs-category" data-category="lighting">
+                            <div class="cs-cat-header">
+                                <div class="cs-cat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <circle cx="12" cy="10" r="4" stroke="currentColor" stroke-width="1.5" />
+                                        <path d="M9 16h6M10 19h4" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" />
+                                        <path d="M12 2v2M4 10H2M22 10h-2M5.64 4.64l1.41 1.41M16.95 6.05l1.41-1.41"
+                                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <span class="cs-cat-name">Интеллектуальное освещение</span>
+                                <span class="cs-cat-price" data-price-el="lighting">—</span>
+                            </div>
+                            <div class="cs-tiers">
+                                <label class="cs-tier">
+                                    <input type="radio" name="lighting" value="0" checked>
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Нет</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="lighting" value="6600">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Базовый</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="lighting" value="9200">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Расширенный</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="lighting" value="13800">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Премиум</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 2. Климат -->
+                        <div class="cs-category" data-category="climate">
+                            <div class="cs-cat-header">
+                                <div class="cs-cat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" />
+                                        <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5" />
+                                        <path d="M12 9v3l2 2" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="cs-cat-name">Система климат-контроля</span>
+                                <span class="cs-cat-price" data-price-el="climate">—</span>
+                            </div>
+                            <div class="cs-tiers">
+                                <label class="cs-tier">
+                                    <input type="radio" name="climate" value="0" checked>
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Нет</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="climate" value="13200">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Базовый</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="climate" value="18500">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Расширенный</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="climate" value="27700">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Премиум</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 3. Мультимедиа -->
+                        <div class="cs-category" data-category="multimedia">
+                            <div class="cs-cat-header">
+                                <div class="cs-cat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <rect x="4" y="4" width="16" height="12" rx="2" stroke="currentColor"
+                                            stroke-width="1.5" />
+                                        <path d="M9 20h6M12 16v4" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <span class="cs-cat-name">Мультимедиа и аудио</span>
+                                <span class="cs-cat-price" data-price-el="multimedia">—</span>
+                            </div>
+                            <div class="cs-tiers">
+                                <label class="cs-tier">
+                                    <input type="radio" name="multimedia" value="0" checked>
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Нет</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="multimedia" value="1100">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Базовый</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="multimedia" value="1500">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Расширенный</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="multimedia" value="2300">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Премиум</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 4. Домофония -->
+                        <div class="cs-category" data-category="intercom" data-fixed="true">
+                            <div class="cs-cat-header">
+                                <div class="cs-cat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <rect x="6" y="2" width="12" height="20" rx="2" stroke="currentColor"
+                                            stroke-width="1.5" />
+                                        <circle cx="12" cy="8" r="2" stroke="currentColor" stroke-width="1.5" />
+                                        <path d="M9 14h6M9 17h6" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <span class="cs-cat-name">Видеодомофония</span>
+                                <span class="cs-cat-price" data-price-el="intercom">—</span>
+                            </div>
+                            <div class="cs-tiers">
+                                <label class="cs-tier">
+                                    <input type="radio" name="intercom" value="0" checked>
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Нет</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="intercom" value="66200">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Базовый</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="intercom" value="92700">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Расширенный</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="intercom" value="138900">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Премиум</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 5. Проектирование -->
+                        <div class="cs-category" data-category="project" data-fixed="true">
+                            <div class="cs-cat-header">
+                                <div class="cs-cat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M12 2L4 7v10l8 5 8-5V7l-8-5z" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linejoin="round" />
+                                        <path d="M12 12v10M12 12L4 7M12 12l8-5" stroke="currentColor" stroke-width="1.5"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="cs-cat-name">Разработка проекта и монтаж</span>
+                                <span class="cs-cat-price" data-price-el="project">—</span>
+                            </div>
+                            <div class="cs-tiers">
+                                <label class="cs-tier">
+                                    <input type="radio" name="project" value="0" checked>
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Нет</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="project" value="96500">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Базовый</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="project" value="135100">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Расширенный</span>
+                                </label>
+                                <label class="cs-tier">
+                                    <input type="radio" name="project" value="202600">
+                                    <span class="cs-tier-dot"></span>
+                                    <span class="cs-tier-label">Премиум</span>
+                                </label>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right: summary -->
+                <div class="constructor-summary">
+                    <div class="cs-summary-inner">
+                        <div class="cs-summary-label">Предварительная оценка</div>
+                        <div class="cs-summary-total" id="totalPrice">0 ₽</div>
+                        <div class="cs-summary-area" id="summaryArea">100 м²</div>
+
+                        <div class="cs-summary-breakdown" id="summaryBreakdown">
+                            <p class="cs-summary-empty">Выберите хотя бы одну систему для расчёта</p>
+                        </div>
+
+                        <a href="#contact" class="cs-summary-btn" id="constructorSubmit">
+                            <span>Оставить заявку</span>
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+
+                        <p class="cs-summary-note">Точная стоимость рассчитывается после выезда специалиста</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // ─── Preloader ────────────────────────────────────────
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('preloader').classList.add('hidden');
+                document.body.classList.add('loaded');
+                // Init all animations AFTER preloader
+                initAnimations();
+            }, 800);
+        });
+
+        function initAnimations() {
+            // ─── Hero Entrance ─────────────────────────────────
+            const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+            tl.fromTo('.hero-label', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 })
+                .fromTo('.hero-title', { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 1 }, '-=0.4')
+                .fromTo('.hero-accent-line', { scaleY: 0 }, { scaleY: 1, transformOrigin: 'top', duration: 0.6 }, '-=0.6')
+                .fromTo('.hero-subtitle', { y: 25, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 }, '-=0.4')
+                .fromTo('.hero-btn', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7 }, '-=0.3')
+                .fromTo('.hero-scroll', { opacity: 0 }, { opacity: 1, duration: 0.6 }, '-=0.2');
+
+            // ─── ScrollTrigger helper ────────────────────────────
+            function reveal(targets, fromVars, toVars, triggerEl, stagger) {
+                gsap.fromTo(targets, fromVars, {
+                    ...toVars,
+                    scrollTrigger: {
+                        trigger: triggerEl || targets,
+                        start: 'top 90%',
+                        toggleActions: 'play none none none'
+                    },
+                    stagger: stagger || 0
+                });
+            }
+
+            // ─── Section headers ─────────────────────────────────
+            gsap.utils.toArray('.section-header').forEach(header => {
+                reveal(header, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'power2.out' }, header);
+            });
+
+            // ─── Services cards stagger ──────────────────────────
+            reveal('.service-card',
+                { y: 50, opacity: 0 },
+                { y: 0, opacity: 1, duration: 0.7, ease: 'power2.out' },
+                '.services-grid', 0.12
+            );
+
+            // ─── About section ───────────────────────────────────
+            reveal('.about-left',
+                { x: -40, opacity: 0 },
+                { x: 0, opacity: 1, duration: 0.9, ease: 'power2.out' },
+                '.about-grid'
+            );
+            reveal('.about-right',
+                { x: 40, opacity: 0 },
+                { x: 0, opacity: 1, duration: 0.9, ease: 'power2.out', delay: 0.2 },
+                '.about-grid'
+            );
+
+            // ─── Stat counter animation ──────────────────────────
+            gsap.utils.toArray('[data-count]').forEach(el => {
+                const target = parseInt(el.dataset.count);
+                const obj = { val: 0 };
+                gsap.to(obj, {
+                    scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' },
+                    val: target,
+                    duration: 2,
+                    ease: 'power1.out',
+                    onUpdate: () => {
+                        el.textContent = Math.round(obj.val) + '+';
+                    }
+                });
+            });
+
+            // ─── Control cards stagger ───────────────────────────
+            reveal('.control-card',
+                { y: 40, opacity: 0 },
+                { y: 0, opacity: 1, duration: 0.6, ease: 'power2.out' },
+                '.control-grid', 0.1
+            );
+
+            // ─── Project items stagger ───────────────────────────
+            reveal('.project-item',
+                { y: 50, opacity: 0 },
+                { y: 0, opacity: 1, duration: 0.7, ease: 'power2.out' },
+                '.projects-showcase', 0.15
+            );
+
+            // ─── Contact section ─────────────────────────────────
+            reveal('.contact-info',
+                { x: -30, opacity: 0 },
+                { x: 0, opacity: 1, duration: 0.8, ease: 'power2.out' },
+                '.contact-grid'
+            );
+            reveal('.contact-form-wrap',
+                { x: 30, opacity: 0 },
+                { x: 0, opacity: 1, duration: 0.8, ease: 'power2.out', delay: 0.15 },
+                '.contact-grid'
+            );
+
+            // ─── Smart Demo: Phone entrance ──────────────────────
+            gsap.fromTo('.phone-mockup',
+                { y: 80, opacity: 0, scale: 0.9 },
+                {
+                    y: 0, opacity: 1, scale: 1, duration: 1.2, ease: 'power3.out',
+                    scrollTrigger: { trigger: '.demo-stage', start: 'top 90%', toggleActions: 'play none none none' }
+                }
+            );
+
+            // ─── Floating icons entrance + perpetual float ──────
+            const floatIcons = gsap.utils.toArray('.eco-float');
+            floatIcons.forEach((icon, i) => {
+                gsap.fromTo(icon,
+                    { scale: 0, opacity: 0 },
+                    {
+                        scale: 1, opacity: 1, duration: 0.6, delay: 0.3 + i * 0.12, ease: 'back.out(1.7)',
+                        scrollTrigger: { trigger: '.demo-stage', start: 'top 85%', toggleActions: 'play none none none' }
+                    }
+                );
+                gsap.to(icon, {
+                    y: 'random(-12, 12)',
+                    x: 'random(-6, 6)',
+                    duration: 'random(2.5, 4)',
+                    repeat: -1,
+                    yoyo: true,
+                    ease: 'sine.inOut',
+                    delay: 1.5 + i * 0.3
+                });
+            });
+
+            // Refresh ScrollTrigger after everything is set up
+            ScrollTrigger.refresh();
+        }
+
+        // ─── Header scroll ────────────────────────────────────
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.pageYOffset > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ─── Burger ───────────────────────────────────────────
+        document.getElementById('burger').addEventListener('click', () => {
+            document.getElementById('nav').classList.toggle('open');
+            document.getElementById('burger').classList.toggle('active');
+        });
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('nav').classList.remove('open');
+                document.getElementById('burger').classList.remove('active');
+            });
+        });
+
+        // ─── Smooth scroll ───────────────────────────────────
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ─── Form ────────────────────────────────────────────
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+        });
+
+        // ─── Phone Toggle Buttons ─────────────────────────────
+        const smartDemoSection = document.querySelector('.smart-demo');
+        const climatePanel = document.getElementById('climatePanel');
+        const tempRange = document.getElementById('tempRange');
+        const humRange = document.getElementById('humRange');
+        const tempValueEl = document.getElementById('tempValue');
+        const humValueEl = document.getElementById('humValue');
+        const tempStatEl = document.querySelectorAll('.app-stat-value')[0];
+        const humStatEl = document.querySelectorAll('.app-stat-value')[1];
+
+        // Climate range inputs
+        tempRange.addEventListener('input', (e) => {
+            e.stopPropagation();
+            const val = tempRange.value;
+            tempValueEl.textContent = val + '°C';
+            if (tempStatEl) tempStatEl.textContent = val + '°';
+        });
+        humRange.addEventListener('input', (e) => {
+            e.stopPropagation();
+            const val = humRange.value;
+            humValueEl.textContent = val + '%';
+            if (humStatEl) humStatEl.textContent = val + '%';
+        });
+        // Prevent slider drag from toggling the card
+        [tempRange, humRange].forEach(r => {
+            r.addEventListener('click', (e) => e.stopPropagation());
+            r.addEventListener('mousedown', (e) => e.stopPropagation());
+            r.addEventListener('touchstart', (e) => e.stopPropagation());
+        });
+        climatePanel.addEventListener('click', (e) => e.stopPropagation());
+
+        document.querySelectorAll('.app-room-toggle').forEach(toggle => {
+            toggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggle.classList.toggle('on');
+                const card = toggle.closest('.app-room-card');
+                card.classList.toggle('app-room--active', toggle.classList.contains('on'));
+                const controlType = toggle.dataset.control;
+
+                // Update status text
+                const statusEl = card.querySelector('.app-room-status');
+                const name = card.querySelector('.app-room-name').textContent;
+                if (toggle.classList.contains('on')) {
+                    if (name === 'Освещение') statusEl.textContent = 'Вкл · 3 зоны';
+                    else if (name === 'Климат') statusEl.textContent = tempRange.value + '° · Авто';
+                    else if (name === 'Камеры') statusEl.textContent = '4 онлайн';
+                    else if (name === 'Шторы') statusEl.textContent = 'Открыты';
+                } else {
+                    statusEl.textContent = name === 'Шторы' ? 'Закрыты' : 'Выкл';
+                }
+
+                // Lighting: toggle brightness effect on entire section
+                if (controlType === 'lighting') {
+                    if (toggle.classList.contains('on')) {
+                        smartDemoSection.classList.add('lighting-on');
+                    } else {
+                        smartDemoSection.classList.remove('lighting-on');
+                    }
+                }
+
+                // Climate: toggle sliders panel
+                if (controlType === 'climate') {
+                    if (toggle.classList.contains('on')) {
+                        climatePanel.classList.add('visible');
+                    } else {
+                        climatePanel.classList.remove('visible');
+                    }
+                }
+
+                // Update active device count
+                const activeCount = document.querySelectorAll('.app-room-toggle.on').length;
+                const countEl = document.querySelectorAll('.app-stat-value')[2];
+                if (countEl) countEl.textContent = activeCount;
+            });
+        });
+
+        // Card click also toggles (but not when clicking sliders)
+        document.querySelectorAll('.app-room-card').forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (e.target.closest('.climate-panel')) return;
+                const toggle = card.querySelector('.app-room-toggle');
+                if (toggle) toggle.click();
+            });
+        });
+
+        // ─── Bottom Nav Tabs ──────────────────────────────────
+        document.querySelectorAll('.app-nav-item').forEach(navItem => {
+            navItem.addEventListener('click', (e) => {
+                e.stopPropagation();
+                // Remove active from all nav items
+                document.querySelectorAll('.app-nav-item').forEach(n => n.classList.remove('active'));
+                // Set clicked as active
+                navItem.classList.add('active');
+
+                const tab = navItem.dataset.tab;
+                const screen = document.querySelector('.phone-screen');
+                const rooms = screen.querySelector('.app-rooms');
+                const stats = screen.querySelector('.app-stats-row');
+                const appBar = screen.querySelector('.app-bar');
+
+                if (tab === 'home') {
+                    // Show main view
+                    if (appBar) {
+                        appBar.querySelector('.app-greeting').textContent = 'ДОБРО ПОЖАЛОВАТЬ';
+                        appBar.querySelector('.app-home-name').textContent = 'Мой дом';
+                    }
+                    if (rooms) rooms.style.opacity = '1';
+                    if (stats) stats.style.opacity = '1';
+                } else if (tab === 'history') {
+                    // Show history view hint
+                    if (appBar) {
+                        appBar.querySelector('.app-greeting').textContent = 'ЖУРНАЛ СОБЫТИЙ';
+                        appBar.querySelector('.app-home-name').textContent = 'История';
+                    }
+                    if (rooms) {
+                        rooms.style.opacity = '0.35';
+                        setTimeout(() => { rooms.style.opacity = '1'; }, 800);
+                    }
+                } else if (tab === 'settings') {
+                    // Show settings view hint
+                    if (appBar) {
+                        appBar.querySelector('.app-greeting').textContent = 'КОНФИГУРАЦИЯ';
+                        appBar.querySelector('.app-home-name').textContent = 'Настройки';
+                    }
+                    if (rooms) {
+                        rooms.style.opacity = '0.35';
+                        setTimeout(() => { rooms.style.opacity = '1'; }, 800);
+                    }
+                }
+            });
+        });
+
+        // ─── Constructor Modal ────────────────────────────────
+        (function () {
+            const overlay = document.getElementById('constructorOverlay');
+            const modal = document.getElementById('constructorModal');
+            const openBtn = document.getElementById('openConstructor');
+            const closeBtn = document.getElementById('constructorClose');
+            const submitBtn = document.getElementById('constructorSubmit');
+            const areaRange = document.getElementById('areaRange');
+            const areaInput = document.getElementById('areaInput');
+            const totalPriceEl = document.getElementById('totalPrice');
+            const summaryAreaEl = document.getElementById('summaryArea');
+            const breakdownEl = document.getElementById('summaryBreakdown');
+
+            const CATEGORIES = {
+                lighting: { name: 'Освещение', fixed: false },
+                climate: { name: 'Климат-контроль', fixed: false },
+                multimedia: { name: 'Мультимедиа', fixed: false },
+                intercom: { name: 'Домофония', fixed: true },
+                project: { name: 'Проект и монтаж', fixed: true }
+            };
+
+            const TIER_NAMES = { 0: '', 6600: 'Базовый', 9200: 'Расширенный', 13800: 'Премиум', 13200: 'Базовый', 18500: 'Расширенный', 27700: 'Премиум', 1100: 'Базовый', 1500: 'Расширенный', 2300: 'Премиум', 66200: 'Базовый', 92700: 'Расширенный', 138900: 'Премиум', 96500: 'Базовый', 135100: 'Расширенный', 202600: 'Премиум' };
+
+            function openModal() {
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            openBtn.addEventListener('click', openModal);
+            closeBtn.addEventListener('click', closeModal);
+            overlay.addEventListener('click', (e) => {
+                if (e.target === overlay) closeModal();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && overlay.classList.contains('active')) closeModal();
+            });
+
+            // Submit closes modal and scrolls to contact
+            submitBtn.addEventListener('click', (e) => {
+                closeModal();
+            });
+
+            // Range fill
+            function updateRangeFill() {
+                const min = parseInt(areaRange.min);
+                const max = parseInt(areaRange.max);
+                const val = parseInt(areaRange.value);
+                const percent = ((val - min) / (max - min)) * 100;
+                areaRange.style.setProperty('--range-percent', percent + '%');
+            }
+
+            // Sync area inputs
+            areaRange.addEventListener('input', () => {
+                areaInput.value = areaRange.value;
+                updateRangeFill();
+                recalculate();
+            });
+
+            areaInput.addEventListener('input', () => {
+                let v = parseInt(areaInput.value) || 30;
+                v = Math.max(30, Math.min(500, v));
+                areaRange.value = v;
+                updateRangeFill();
+                recalculate();
+            });
+
+            areaInput.addEventListener('blur', () => {
+                let v = parseInt(areaInput.value) || 30;
+                v = Math.max(30, Math.min(500, v));
+                areaInput.value = v;
+                areaRange.value = v;
+                updateRangeFill();
+                recalculate();
+            });
+
+            updateRangeFill();
+
+            // Radio change
+            document.querySelectorAll('.cs-tiers input[type="radio"]').forEach(radio => {
+                radio.addEventListener('change', recalculate);
+            });
+
+            function formatPrice(n) {
+                return n.toLocaleString('ru-RU') + ' ₽';
+            }
+
+            function recalculate() {
+                const area = parseInt(areaRange.value) || 100;
+                let total = 0;
+                const items = [];
+
+                summaryAreaEl.textContent = area + ' м²';
+
+                for (const [key, cat] of Object.entries(CATEGORIES)) {
+                    const checkedRadio = document.querySelector(`input[name="${key}"]:checked`);
+                    const pricePerUnit = parseInt(checkedRadio.value) || 0;
+                    const categoryEl = document.querySelector(`[data-category="${key}"]`);
+                    const priceEl = document.querySelector(`[data-price-el="${key}"]`);
+
+                    if (pricePerUnit > 0) {
+                        const cost = cat.fixed ? pricePerUnit : pricePerUnit * area;
+                        total += cost;
+                        categoryEl.classList.add('cs-active');
+                        priceEl.textContent = formatPrice(cost);
+                        items.push({
+                            name: cat.name,
+                            tier: TIER_NAMES[pricePerUnit] || '',
+                            cost: cost
+                        });
+                    } else {
+                        categoryEl.classList.remove('cs-active');
+                        priceEl.textContent = '—';
+                    }
+                }
+
+                // Update total with animation
+                totalPriceEl.textContent = formatPrice(total);
+
+                // Update breakdown
+                if (items.length === 0) {
+                    breakdownEl.innerHTML = '<p class="cs-summary-empty">Выберите хотя бы одну систему для расчёта</p>';
+                } else {
+                    breakdownEl.innerHTML = items.map(item => `
+                        <div class="cs-breakdown-item">
+                            <div>
+                                <div class="cs-breakdown-name">${item.name}</div>
+                                <div class="cs-breakdown-tier">${item.tier}</div>
+                            </div>
+                            <div class="cs-breakdown-cost">${formatPrice(item.cost)}</div>
+                        </div>
+                    `).join('');
+                }
+            }
+
+            // Initial calculation
+            recalculate();
+        })();
+    </script>
+</body>
+
+</html>

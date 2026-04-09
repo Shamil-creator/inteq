@@ -697,6 +697,20 @@
                             <span>Предварительная оценка</span>
                         </div>
                         <div class="calc-summary-total" id="calcTotalPrice">0 ₽</div>
+                        <div class="calc-discount" id="calcDiscount" style="display:none;">
+                            <div class="calc-discount-badge">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L9 9H2l6 4.5L5.5 21 12 16l6.5 5-2.5-7.5L22 9h-7L12 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Скидка 10% при заявке с сайта</span>
+                            </div>
+                            <div class="calc-discount-prices">
+                                <span class="calc-discount-old" id="calcOldPrice"></span>
+                                <span class="calc-discount-arrow">→</span>
+                                <span class="calc-discount-new" id="calcNewPrice"></span>
+                            </div>
+                            <div class="calc-discount-save">Вы экономите: <strong id="calcSaveAmount"></strong></div>
+                        </div>
                         <div class="calc-summary-area" id="calcSummaryArea">100 м²</div>
 
                         <div class="calc-summary-breakdown" id="calcSummaryBreakdown">
@@ -704,7 +718,7 @@
                         </div>
 
                         <a href="#contact" class="calc-summary-btn" id="calcSubmitBtn">
-                            <span>Оставить заявку</span>
+                            <span>Оставить заявку — скидка 10%</span>
                             <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
                                 <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5"
                                     stroke-linecap="round" stroke-linejoin="round" />
@@ -714,6 +728,34 @@
                         <p class="calc-summary-note">Точная стоимость рассчитывается после выезда специалиста</p>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner" id="promoBanner">
+        <div class="promo-banner-glow"></div>
+        <div class="container">
+            <div class="promo-inner">
+                <div class="promo-content">
+                    <div class="promo-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <circle cx="8.5" cy="8.5" r="2" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="15.5" cy="15.5" r="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M20 4L4 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="promo-text">
+                        <h3 class="promo-title">Скидка 10% на проект</h3>
+                        <p class="promo-desc">Оставьте заявку на сайте и получите скидку на проектирование и монтаж умного дома</p>
+                    </div>
+                </div>
+                <a href="#contact" class="promo-btn">
+                    <span>Получить скидку</span>
+                    <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
             </div>
         </div>
     </section>
@@ -746,15 +788,21 @@
                             <input type="text" id="name" required placeholder=" ">
                             <label for="name">Ваше имя</label>
                         </div>
-                        <div class="form-group">
-                            <input type="tel" id="phone" required placeholder=" ">
+                        <div class="form-group form-group--phone">
+                            <input type="tel" id="phone" required placeholder=" " autocomplete="tel" maxlength="15">
                             <label for="phone">Телефон</label>
+                            <span class="phone-prefix">+7</span>
                         </div>
                         <div class="form-group">
                             <textarea id="message" rows="3" placeholder=" "></textarea>
                             <label for="message">Расскажите о проекте</label>
                         </div>
-                        <button type="submit" class="form-btn">
+                        <label class="form-consent">
+                            <input type="checkbox" id="consentCheckbox" required>
+                            <span class="form-consent-check"></span>
+                            <span class="form-consent-text">Я даю согласие на обработку <a href="privacy.html" target="_blank">персональных данных</a> и принимаю <a href="terms.html" target="_blank">пользовательское соглашение</a></span>
+                        </label>
+                        <button type="submit" class="form-btn" id="formSubmitBtn" disabled>
                             <span>Отправить заявку</span>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                                 <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5"
@@ -798,7 +846,11 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>© 2026 Интек. Все права защищены.</span>
+                <div class="footer-legal">
+                    <a href="privacy.html">Политика конфиденциальности</a>
+                    <a href="terms.html">Пользовательское соглашение</a>
+                </div>
+                <span>&copy; 2026 Интек. Все права защищены.</span>
             </div>
         </div>
     </footer>
@@ -1242,9 +1294,127 @@
         });
 
         // ─── Form ────────────────────────────────────────────
-        document.getElementById('contactForm').addEventListener('submit', (e) => {
+        const consentCheckbox = document.getElementById('consentCheckbox');
+        const formSubmitBtn = document.getElementById('formSubmitBtn');
+        const phoneInput = document.getElementById('phone');
+
+        // Phone mask: (XXX) XXX-XX-XX  (prefix +7 is shown via CSS)
+        let phoneDigitsStore = '';
+
+        function formatPhone(d) {
+            let f = '';
+            if (d.length > 0) f = '(' + d.slice(0, 3);
+            if (d.length > 3) f += ') ' + d.slice(3, 6);
+            else if (d.length === 3) f += ')';
+            if (d.length > 6) f += '-' + d.slice(6, 8);
+            if (d.length > 8) f += '-' + d.slice(8, 10);
+            return f;
+        }
+
+        phoneInput.addEventListener('keydown', (e) => {
+            // Backspace/Delete: remove last digit from store
+            if (e.key === 'Backspace' || e.key === 'Delete') {
+                e.preventDefault();
+                if (phoneDigitsStore.length > 0) {
+                    phoneDigitsStore = phoneDigitsStore.slice(0, -1);
+                    phoneInput.value = formatPhone(phoneDigitsStore);
+                }
+                return;
+            }
+            // Allow: tab, escape, enter, arrows
+            if (['Tab', 'Escape', 'Enter', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) return;
+            // Allow Ctrl/Cmd+A, C, V, X
+            if ((e.ctrlKey || e.metaKey) && ['a', 'c', 'v', 'x'].includes(e.key.toLowerCase())) return;
+            // Block non-digit keys
+            if (!/^\d$/.test(e.key)) {
+                e.preventDefault();
+                return;
+            }
+            // Add digit
             e.preventDefault();
-            alert('Спасибо! Мы свяжемся с вами в ближайшее время.');
+            if (phoneDigitsStore.length >= 10) return;
+            phoneDigitsStore += e.key;
+            phoneInput.value = formatPhone(phoneDigitsStore);
+        });
+
+        phoneInput.addEventListener('paste', (e) => {
+            e.preventDefault();
+            const paste = (e.clipboardData || window.clipboardData).getData('text');
+            let digits = paste.replace(/\D/g, '');
+            if ((digits.startsWith('7') || digits.startsWith('8')) && digits.length > 10) {
+                digits = digits.slice(1);
+            }
+            phoneDigitsStore = digits.slice(0, 10);
+            phoneInput.value = formatPhone(phoneDigitsStore);
+        });
+
+        // Sync store if user somehow changes input directly (autofill etc.)
+        phoneInput.addEventListener('input', () => {
+            const raw = phoneInput.value.replace(/\D/g, '');
+            if (raw !== phoneDigitsStore) {
+                let digits = raw;
+                if ((digits.startsWith('7') || digits.startsWith('8')) && digits.length > 10) {
+                    digits = digits.slice(1);
+                }
+                phoneDigitsStore = digits.slice(0, 10);
+                phoneInput.value = formatPhone(phoneDigitsStore);
+            }
+        });
+
+        consentCheckbox.addEventListener('change', () => {
+            formSubmitBtn.disabled = !consentCheckbox.checked;
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!consentCheckbox.checked) return;
+            // Validate phone has 10 digits
+            const phoneDigits = phoneInput.value.replace(/\D/g, '');
+            if (phoneDigits.length < 10) {
+                phoneInput.focus();
+                return;
+            }
+
+            const nameVal = document.getElementById('name').value.trim();
+            const phoneVal = phoneInput.value.trim();
+            const messageVal = document.getElementById('message').value.trim();
+
+            // Disable button while sending
+            formSubmitBtn.disabled = true;
+            formSubmitBtn.querySelector('span').textContent = 'Отправка...';
+
+            try {
+                const res = await fetch('/send.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name: nameVal, phone: phoneVal, message: messageVal })
+                });
+                const data = await res.json();
+
+                if (data.ok) {
+                    // Success state
+                    formSubmitBtn.querySelector('span').textContent = 'Заявка отправлена!';
+                    formSubmitBtn.classList.add('form-btn--success');
+                    document.getElementById('contactForm').reset();
+                    phoneDigitsStore = '';
+                    consentCheckbox.checked = false;
+
+                    setTimeout(() => {
+                        formSubmitBtn.querySelector('span').textContent = 'Отправить заявку';
+                        formSubmitBtn.classList.remove('form-btn--success');
+                        formSubmitBtn.disabled = true;
+                    }, 3000);
+                } else {
+                    throw new Error('Server error');
+                }
+            } catch (err) {
+                formSubmitBtn.querySelector('span').textContent = 'Ошибка, попробуйте ещё раз';
+                formSubmitBtn.disabled = false;
+
+                setTimeout(() => {
+                    formSubmitBtn.querySelector('span').textContent = 'Отправить заявку';
+                }, 3000);
+            }
         });
 
         // ─── Phone Toggle Buttons ─────────────────────────────
@@ -1613,6 +1783,23 @@
 
                 // Animate total
                 calcTotalPriceEl.textContent = calcFormatPrice(total);
+
+                // Discount block
+                const discountBlock = document.getElementById('calcDiscount');
+                const oldPriceEl = document.getElementById('calcOldPrice');
+                const newPriceEl = document.getElementById('calcNewPrice');
+                const saveAmountEl = document.getElementById('calcSaveAmount');
+                if (total > 0) {
+                    const discounted = Math.round(total * 0.9);
+                    const saved = total - discounted;
+                    discountBlock.style.display = '';
+                    oldPriceEl.textContent = calcFormatPrice(total);
+                    newPriceEl.textContent = calcFormatPrice(discounted);
+                    saveAmountEl.textContent = calcFormatPrice(saved);
+                    calcTotalPriceEl.textContent = calcFormatPrice(discounted);
+                } else {
+                    discountBlock.style.display = 'none';
+                }
 
                 // Update breakdown
                 if (items.length === 0) {

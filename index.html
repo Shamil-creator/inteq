@@ -1237,6 +1237,7 @@
 
             // ─── Floating icons entrance + perpetual float ──────
             const floatIcons = gsap.utils.toArray('.eco-float');
+            const floatTweens = [];
             floatIcons.forEach((icon, i) => {
                 gsap.fromTo(icon,
                     { scale: 0, opacity: 0 },
@@ -1245,15 +1246,27 @@
                         scrollTrigger: { trigger: '.demo-stage', start: 'top 85%', toggleActions: 'play none none none' }
                     }
                 );
-                gsap.to(icon, {
+                const ft = gsap.to(icon, {
                     y: 'random(-12, 12)',
                     x: 'random(-6, 6)',
                     duration: 'random(2.5, 4)',
                     repeat: -1,
                     yoyo: true,
                     ease: 'sine.inOut',
-                    delay: 1.5 + i * 0.3
+                    delay: 1.5 + i * 0.3,
+                    paused: true
                 });
+                floatTweens.push(ft);
+            });
+            // Play/pause perpetual float based on section visibility
+            ScrollTrigger.create({
+                trigger: '.smart-demo',
+                start: 'top bottom',
+                end: 'bottom top',
+                onEnter: () => floatTweens.forEach(t => t.play()),
+                onLeave: () => floatTweens.forEach(t => t.pause()),
+                onEnterBack: () => floatTweens.forEach(t => t.play()),
+                onLeaveBack: () => floatTweens.forEach(t => t.pause())
             });
 
             // Refresh ScrollTrigger after everything is set up

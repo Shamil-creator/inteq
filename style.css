@@ -124,8 +124,7 @@ body.loaded {
 
 .header.scrolled {
     padding: 16px 40px;
-    background: rgba(10, 10, 10, 0.92);
-    backdrop-filter: blur(20px);
+    background: rgba(10, 10, 10, 0.97);
     border-bottom: 1px solid rgba(232, 116, 12, 0.15);
 }
 
@@ -242,7 +241,7 @@ body.loaded {
     height: 100%;
     object-fit: cover;
     transform: scale(1.08);
-    animation: heroZoom 20s var(--ease) infinite alternate;
+    animation: heroZoom 20s var(--ease) 1 alternate forwards;
 }
 
 @keyframes heroZoom {
@@ -433,13 +432,12 @@ body.loaded {
 
 .service-card {
     padding: 36px 30px;
-    background: linear-gradient(160deg, rgba(30, 30, 32, 0.9) 0%, rgba(18, 18, 20, 0.95) 100%);
+    background: linear-gradient(160deg, rgba(30, 30, 32, 0.95) 0%, rgba(18, 18, 20, 0.98) 100%);
     border: 1px solid rgba(255, 255, 255, 0.06);
     border-radius: 20px;
     transition: all 0.5s var(--ease);
     position: relative;
     overflow: hidden;
-    backdrop-filter: blur(8px);
 }
 
 .service-card::before {
@@ -700,7 +698,6 @@ body.loaded {
     border-radius: 16px;
     margin-bottom: 14px;
     gap: 0;
-    backdrop-filter: blur(8px);
 }
 
 .app-stat {
@@ -754,7 +751,6 @@ body.loaded {
     gap: 4px;
     transition: all 0.3s var(--ease);
     cursor: pointer;
-    backdrop-filter: blur(4px);
 }
 
 .app-room-card:hover {
@@ -999,7 +995,6 @@ body.loaded {
 .eco-float {
     position: absolute;
     z-index: 3;
-    will-change: transform;
 }
 
 .eco-float-inner {
@@ -1008,8 +1003,7 @@ body.loaded {
     align-items: center;
     gap: 8px;
     padding: 14px 18px;
-    background: rgba(18, 18, 18, 0.9);
-    backdrop-filter: blur(16px);
+    background: rgba(18, 18, 18, 0.95);
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 18px;
     transition: all 0.35s var(--ease);
@@ -1386,10 +1380,9 @@ body.loaded {
 
 .contact-form-wrap {
     padding: 44px;
-    background: linear-gradient(160deg, rgba(28, 28, 30, 0.9) 0%, rgba(16, 16, 18, 0.95) 100%);
+    background: linear-gradient(160deg, rgba(28, 28, 30, 0.95) 0%, rgba(16, 16, 18, 0.98) 100%);
     border: 1px solid rgba(255, 255, 255, 0.06);
     border-radius: 24px;
-    backdrop-filter: blur(12px);
     box-shadow: 0 24px 64px rgba(0, 0, 0, 0.2);
 }
 
@@ -2368,8 +2361,7 @@ body.loaded {
     .nav {
         position: fixed;
         inset: 0;
-        background: rgba(10, 10, 10, 0.96);
-        backdrop-filter: blur(20px);
+        background: rgba(10, 10, 10, 0.98);
         flex-direction: column;
         align-items: center;
         justify-content: center;
@@ -2519,9 +2511,7 @@ body.loaded {
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: rgba(0, 0, 0, 0.88);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -3104,5 +3094,21 @@ body.loaded {
 
     .calc-area-num {
         text-align: center;
+    }
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .hero-bg img {
+        animation: none;
+        transform: scale(1);
     }
 }

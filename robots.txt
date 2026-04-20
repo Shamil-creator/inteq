@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /send.php
+Disallow: /webhook.php
+
+Sitemap: https://интек-спб.рф/sitemap.xml
+
+Host: интек-спб.рф
